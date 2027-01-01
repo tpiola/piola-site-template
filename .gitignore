@@ -12,3 +12,7 @@ dist/
 .vercel/
 next-env.d.ts
 coverage/
+
+# env files (todas as variantes)
+.env*
+!.env.example
